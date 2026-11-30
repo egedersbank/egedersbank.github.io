@@ -1,4 +1,4 @@
-# DersBank tanıtım sitesi
+# EgeDersbank tanıtım sitesi
 
 Ege EEE öğrencilerinin ders kaynakları topluluğunu anlatan tek sayfalık, statik site. Hiçbir veri toplamaz.
 
