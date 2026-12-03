@@ -14,7 +14,7 @@ Yayın: https://egedersbank.github.io
 
 - Metin: `src/components/site/` içindeki bölüm dosyasını düzenle (`Acilis`, `Neden`, `Ispat`, `Rutbeler`, `Puan`, `Baslamak`, `Kurallar`, `Sorular`, `Kapanis`, `UstCubuk`, `AltBilgi`).
 - Başlık, açıklama ve Telegram bağlantıları: `src/site.config.ts`.
-- `GROUP_URL` boşsa "Telegram grubuna katıl" düğmesi görünmez; düğmeyi göstermek için bağlantıyı oraya yapıştırmak yeterlidir.
+- `CHANNEL_URL` duyuru kanalıdır (üst menüde "Duyurular", kapanışta "Duyuru kanalına katıl"); boşsa ikisi de görünmez.
 
 `main` dalına her gönderim siteyi GitHub Pages'ta yayınlar.
 
